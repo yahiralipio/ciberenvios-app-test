@@ -1,0 +1,3 @@
+Total de peticiones ejecutadas: 50
+Tiempo promedio de respuesta: 176 ms
+Porcentaje de error: 0.00 %
