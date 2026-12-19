@@ -56,6 +56,7 @@ public class RegistrarEnvio implements Task {
 
                 WaitUntil.the(RegistroPage.SPINNER_DESTINO, isVisible()).forNoMoreThan(20).seconds(),
                 Click.on(RegistroPage.SPINNER_DESTINO),
+                WaitUntil.the(RegistroPage.opcionSpinner(destino), isVisible()).forNoMoreThan(10).seconds(),
                 Click.on(RegistroPage.opcionSpinner(destino)),
                 Enter.theValue(peso).into(RegistroPage.CAMPO_PESO),
                 OcultarTeclado.siEstaVisible(),

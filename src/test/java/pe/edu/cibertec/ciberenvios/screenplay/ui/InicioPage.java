@@ -17,6 +17,9 @@ public class InicioPage {
     public static final Target BOTON_ENVIAR = Target.the("botón enviar paquete")
             .located(AppiumBy.id("btn_enviar"));
 
+    public static final Target TARJETA_ACTIVO = Target.the("tarjeta del envío activo")
+            .located(AppiumBy.id("tarjeta_activo"));
+
     public static final Target ERROR_RASTREO = Target.the("error de rastreo")
             .located(AppiumBy.id("err_rastreo"));
 }

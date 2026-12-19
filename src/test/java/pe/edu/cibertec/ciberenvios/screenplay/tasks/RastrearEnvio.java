@@ -26,8 +26,17 @@ public class RastrearEnvio implements Task {
 
     @Override
     public <T extends Actor> void performAs(T actor) {
+
+        try {
+            actor.attemptsTo(
+                    WaitUntil.the(ConstanciaPage.BOTON_IR_INICIO, isVisible()).forNoMoreThan(3).seconds(),
+                    Click.on(ConstanciaPage.BOTON_IR_INICIO)
+            );
+        } catch (Exception ignored) {
+
+        }
+
         actor.attemptsTo(
-                Click.on(ConstanciaPage.BOTON_IR_INICIO),
                 WaitUntil.the(InicioPage.CAMPO_CODIGO, isVisible()).forNoMoreThan(10).seconds(),
                 Enter.theValue(codigo).into(InicioPage.CAMPO_CODIGO),
                 OcultarTeclado.siEstaVisible(),
